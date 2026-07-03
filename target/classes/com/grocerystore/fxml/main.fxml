@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+
+<TabPane xmlns:fx="http://javafx.com/fxml" xmlns="http://javafx.com/javafx"
+          tabClosingPolicy="UNAVAILABLE" styleClass="main-tab-pane">
+    <tabs>
+        <Tab text="Товары">
+            <content>
+                <fx:include source="products.fxml"/>
+            </content>
+        </Tab>
+        <Tab text="Клиенты">
+            <content>
+                <fx:include source="clients.fxml"/>
+            </content>
+        </Tab>
+        <Tab text="Продажи">
+            <content>
+                <fx:include source="sales.fxml"/>
+            </content>
+        </Tab>
+    </tabs>
+</TabPane>

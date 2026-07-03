@@ -1,0 +1,30 @@
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 13px;
+}
+
+.toolbar {
+    -fx-background-color: #f4f4f4;
+    -fx-border-color: #dcdcdc;
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-view {
+    -fx-background-color: white;
+}
+
+.button {
+    -fx-background-color: #2f7d32;
+    -fx-text-fill: white;
+    -fx-background-radius: 4;
+    -fx-padding: 6 14 6 14;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #256428;
+}
+
+.main-tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #e8f5e9;
+}
